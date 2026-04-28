@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandito Adrian Reswara — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" data-page="home">PORTFOLIO</a>
+    <ul class="nav-links">
+      <li><a href="#home" data-page="home" class="nav-link active">Home</a></li>
+      <li><a href="#about" data-page="about" class="nav-link">About</a></li>
+      <li><a href="#education" data-page="education" class="nav-link">Education</a></li>
+      <li><a href="#experience" data-page="experience" class="nav-link">Experience</a></li>
+      <li><a href="#project" data-page="project" class="nav-link">Project</a></li>
+      <li><a href="#contact" data-page="contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+      <span class="theme-icon"></span>
+      <span class="theme-label"></span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home" data-page="home" class="mob-link">Home</a></li>
+    <li><a href="#about" data-page="about" class="mob-link">About</a></li>
+    <li><a href="#education" data-page="education" class="mob-link">Education</a></li>
+    <li><a href="#experience" data-page="experience" class="mob-link">Experience</a></li>
+    <li><a href="#project" data-page="project" class="mob-link">Project</a></li>
+    <li><a href="#contact" data-page="contact" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ===== MAIN CONTAINER ===== -->
+<main class="main-container">
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <div class="hero-wrap">
+      <div class="hero-bg-blob"></div>
+      <div class="hero-content">
+        <div class="hero-photo-wrap">
+          <img src="assets/dito_porto.jpeg" alt="Nandito Adrian Reswara" class="hero-photo">
+          <div class="hero-photo-ring"></div>
+        </div>
+        <div class="hero-text">
+          <p class="hero-greeting">Halo, saya</p>
+          <h1 class="hero-name">Nandito Adrian<br><em>Reswara</em></h1>
+          <p class="hero-role">Business Analytics Graduate</p>
+          <p class="hero-desc">Passionate about translating business needs into elegant digital solutions through analytics, process design, and intuitive UX.</p>
+          <div class="hero-actions">
+            <a href="assets/CV_NANDITO ADRIAN RESWARA.pdf" download class="btn-primary">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+            <a href="#contact" data-page="contact" class="btn-outline nav-link">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <div class="section-header">
+      <span class="section-label">01 — About</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-bio">
+        <p>Hi, I'm <strong>Nandito Adrian Reswara</strong>, a Business Analytics student who enjoys learning how businesses work and how technology can improve everyday processes.</p>
+        <p>I have hands-on experience as a Business Analyst Intern, where I supported requirement gathering, basic business process analysis, and collaborated with different stakeholders in a real operational environment.</p>
+        <p>I am curious, adaptable, and motivated to grow through real-world experiences — looking forward to starting my career in an entry-level role where I can keep learning while making meaningful contributions.</p>
+      </div>
+
+      <div class="skills-panel">
+        <h3 class="skills-heading">Skills</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-meta"><span>Figma</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Visual Paradigm</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Tableau</span><span>70%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Draw.io</span><span>95%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Microsoft Office</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Requirement Gathering</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Business Process</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Flowchart</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>UI/UX Design</span><span>85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>UAT</span><span>70%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>BRD</span><span>75%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="page">
+    <div class="section-header">
+      <span class="section-label">02 — Education</span>
+      <h2 class="section-title">Education</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="edu-info">
+          <h3>Bachelor of Business Analytics</h3>
+          <p class="edu-inst">Bina Nusantara University</p>
+          <span class="edu-period">Sep 2022 — Jul 2026</span>
+          <div class="edu-gpa">
+            <span class="gpa-label">GPA</span>
+            <span class="gpa-value">3.74 / 4.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <div class="edu-info">
+          <h3>Science Major</h3>
+          <p class="edu-inst">SMA Negeri 72 Jakarta</p>
+          <span class="edu-period">Jul 2019 — Jun 2022</span>
+          <div class="edu-gpa">
+            <span class="gpa-label">GPA</span>
+            <span class="gpa-value">86.11 / 100.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="page">
+    <div class="section-header">
+      <span class="section-label">03 — Experience</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+
+    <div class="exp-timeline">
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div>
+              <h3 class="exp-title">Business Development Intern</h3>
+              <p class="exp-company">PT Toyota Astra Financial Services, KINTO</p>
+            </div>
+            <span class="exp-badge current">Present</span>
+          </div>
+          <span class="exp-period"><i class="fas fa-calendar-alt"></i> Apr 2026 — Present</span>
+          <ul class="exp-list">
+            <li>Conducting business and product analysis on KINTO solutions (Kinto Bali and Sales and Lease Back) to understand business models and operational processes</li>
+            <li>Supporting business development initiatives through project coordination and cross-functional collaboration</li>
+            <li>Translating Standard Operating Procedures (SOP) into business process flowcharts to improve process clarity and documentation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div>
+              <h3 class="exp-title">Business Analyst Intern</h3>
+              <p class="exp-company">Rumah Sakit St. Carolus</p>
+            </div>
+          </div>
+          <span class="exp-period"><i class="fas fa-calendar-alt"></i> Aug 2025 — Feb 2026</span>
+          <ul class="exp-list">
+            <li>Conducted requirements elicitation through interviews, observations, and cross-unit discussions to identify operational pain points</li>
+            <li>Analyzed and modeled end-to-end hospital business processes, including outpatient workflows, to improve system alignment</li>
+            <li>Developed comprehensive Business Requirement Documents (BRD) as primary reference for system development</li>
+            <li>Designed flowcharts, ERD, and UI/UX mockups for multiple hospital systems (patient portal, queue system, HD supervision, HR training portal)</li>
+            <li>Acted as liaison between business users and technical teams, ensuring clear translation of business needs</li>
+            <li>Supported System Integration Testing (SIT) and User Acceptance Testing (UAT) to validate system functionality</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-card-top">
+            <div>
+              <h3 class="exp-title">Project Coordinator Intern</h3>
+              <p class="exp-company">Bina Nusantara University, Research Technology Transfer Office</p>
+            </div>
+          </div>
+          <span class="exp-period"><i class="fas fa-calendar-alt"></i> Feb 2025 — Aug 2025</span>
+          <ul class="exp-list">
+            <li>Collected training participant data and developed comprehensive faculty profiles for lecturer training participants</li>
+            <li>Compiled Intellectual Property (IP) data and created profiling reports categorized by faculty and department</li>
+            <li>Drafted formal emails requesting research ethics committee reviews, including assessment form preparation</li>
+            <li>Designed activity diagrams for each feature related to research ethics approval workflows</li>
+            <li>Assisted and supported business development initiatives from the Project Catalist team</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section id="project" class="page">
+    <div class="section-header">
+      <span class="section-label">04 — Work</span>
+      <h2 class="section-title">Business Analyst Intern Project</h2>
+    </div>
+
+    <div class="project-grid">
+
+      <div class="project-card" onclick="openModal(0)">
+        <div class="proj-accent" style="--c:#6366f1"></div>
+        <div class="proj-cat">UI/UX Design</div>
+        <h3 class="proj-title">Antrian Farmasi BPJS</h3>
+        <p class="proj-desc">A UI/UX design project for hospital pharmacy queue system that...</p>
+        <div class="proj-tags">
+          <span>Figma</span>
+        </div>
+        <div class="proj-link">View Details <i class="fas fa-arrow-right"></i></div>
+      </div>
+
+      <div class="project-card" onclick="openModal(1)">
+        <div class="proj-accent" style="--c:#0ea5e9"></div>
+        <div class="proj-cat">UI/UX Design</div>
+        <h3 class="proj-title">Informasi Kamar Rawat Inap</h3>
+        <p class="proj-desc">A UI/UX design project that provides real-time information on inpatient bed...</p>
+        <div class="proj-tags">
+          <span>Figma</span>
+        </div>
+        <div class="proj-link">View Details <i class="fas fa-arrow-right"></i></div>
+      </div>
+
+      <div class="project-card" onclick="openModal(2)">
+        <div class="proj-accent" style="--c:#10b981"></div>
+        <div class="proj-cat">Business Analysis · UI/UX Design</div>
+        <h3 class="proj-title">Supervisi Unit HD</h3>
+        <p class="proj-desc">A system feature designed to digitize patient condition monitoring in...</p>
+        <div class="proj-tags">
+          <span>Visual Paradigm</span><span>Figma</span><span>+1</span>
+        </div>
+        <div class="proj-link">View Details <i class="fas fa-arrow-right"></i></div>
+      </div>
+
+      <div class="project-card" onclick="openModal(3)">
+        <div class="proj-accent" style="--c:#f59e0b"></div>
+        <div class="proj-cat">Business Analysis · UI/UX Design</div>
+        <h3 class="proj-title">Public Training Unit SDM</h3>
+        <p class="proj-desc">A web-based training management application designed to...</p>
+        <div class="proj-tags">
+          <span>Visual Paradigm</span><span>Figma</span><span>+3</span>
+        </div>
+        <div class="proj-link">View Details <i class="fas fa-arrow-right"></i></div>
+      </div>
+
+      <div class="project-card" onclick="openModal(4)">
+        <div class="proj-accent" style="--c:#ef4444"></div>
+        <div class="proj-cat">Business Analysis · UI/UX Design</div>
+        <h3 class="proj-title">Pemesanan Makan Unit Gizi</h3>
+        <p class="proj-desc">A tablet-based food ordering application designed to support...</p>
+        <div class="proj-tags">
+          <span>Visual Paradigm</span><span>Figma</span><span>+1</span>
+        </div>
+        <div class="proj-link">View Details <i class="fas fa-arrow-right"></i></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page">
+    <div class="section-header">
+      <span class="section-label">05 — Contact</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+
+    <div class="contact-wrap">
+      <p class="contact-intro">Tertarik bekerja sama atau ingin tahu lebih lanjut? Jangan ragu untuk menghubungi saya!</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">Email</span>
+            <span id="emailText" class="cc-value">nandito.adrian13@gmail.com</span>
+          </div>
+          <button onclick="copyText('emailText')" class="cc-copy" title="Copy email">
+            <i class="fas fa-copy"></i>
+          </button>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-phone"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">Phone</span>
+            <span id="phoneText" class="cc-value">081299415613</span>
+          </div>
+          <button onclick="copyText('phoneText')" class="cc-copy" title="Copy phone">
+            <i class="fas fa-copy"></i>
+          </button>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon"><i class="fas fa-location-dot"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">Location</span>
+            <span class="cc-value">Jakarta, Indonesia</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://www.linkedin.com/in/nandito-adrian-reswara-61a6b0328" target="_blank" class="linkedin-btn">
+        <i class="fab fa-linkedin"></i>
+        <span>Connect on LinkedIn</span>
+        <i class="fas fa-arrow-right li-arrow"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== MODAL ===== -->
+<div id="projectModal" class="modal-overlay" onclick="handleOverlayClick(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <div class="modal-header">
+      <span id="modalCat" class="modal-cat"></span>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <p id="modalDesc" class="modal-desc"></p>
+
+      <div class="modal-tools">
+    <span class="modal-tools-label">
+      <i class="fas fa-laptop-code"></i> Tools yang Digunakan
+    </span>
+    <div id="modalTools" class="modal-tools-tags"></div>
+
+    </div>
+    <div class="modal-slider">
+      <button class="slider-btn prev" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-track">
+        <img id="modalImage" src="" alt="">
+        <div class="slider-counter">
+          <span id="slideNum">1</span> / <span id="slideTotal">1</span>
+        </div>
+      </div>
+      <button class="slider-btn next" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div id="toast" class="toast">Copied!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
